@@ -106,7 +106,7 @@ module.exports = (env, argv) => {
         } : false,
       }),
       // Las paginas legales comparten el chunk `legal`
-      ...['privacidad', 'terminos', 'eliminacion-de-datos', 'cookies'].map((page) => new HtmlWebpackPlugin({
+      ...['privacidad', 'terminos', 'eliminacion-de-datos', 'cookies', 'privacidad-redmine-estilo-jira'].map((page) => new HtmlWebpackPlugin({
         template: `./src/pages/${page}.html`,
         filename: `${page}.html`,
         chunks: ['legal'],

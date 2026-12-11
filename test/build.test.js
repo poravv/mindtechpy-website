@@ -46,7 +46,7 @@ test('should_not_embed_legal_texts_in_home', () => {
 });
 
 test('should_build_each_legal_page_with_legal_identity_and_canonical', () => {
-  for (const page of ['privacidad', 'terminos', 'eliminacion-de-datos', 'cookies']) {
+  for (const page of ['privacidad', 'terminos', 'eliminacion-de-datos', 'cookies', 'privacidad-redmine-estilo-jira']) {
     const legalHtml = fs.readFileSync(path.join(__dirname, `../dist/${page}.html`), 'utf8');
     assert.match(legalHtml, /RUC 80181095-7/, `${page}: falta el RUC`);
     assert.match(legalHtml, /MINDTECH E\.A\.S\. UNIPERSONAL/, `${page}: falta la razón social`);
@@ -106,7 +106,7 @@ const builtPages = fs.readdirSync(distDir).filter((file) => file.endsWith('.html
 test('should_not_contain_previous_owner_tax_id_when_building_any_page', () => {
   // Partido para que `git grep` del RUC anterior siga dando vacío en el repo
   const previousTaxId = '5379' + '057';
-  assert.equal(builtPages.length, 8);
+  assert.equal(builtPages.length, 9);
   for (const page of builtPages) {
     assert.ok(!fs.readFileSync(path.join(distDir, page), 'utf8').includes(previousTaxId), `${page}: RUC anterior`);
   }
