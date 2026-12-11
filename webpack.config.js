@@ -54,6 +54,7 @@ module.exports = (env, argv) => {
         patterns: [
           { from: 'public/images', to: 'images' },
           { from: 'public/ads.txt', to: '[name][ext]' },
+          { from: 'public/favicon.ico', to: '[name][ext]' },
           { from: 'public/robots.txt', to: '[name][ext]' },
           { from: 'public/sitemap.xml', to: '[name][ext]' }
         ],
