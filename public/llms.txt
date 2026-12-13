@@ -1,0 +1,35 @@
+# MindTechPy
+
+> Empresa de desarrollo de software de Capiatá, departamento Central, Paraguay (MINDTECH E.A.S. UNIPERSONAL, RUC 80181095-7). Software a medida, productos SaaS propios para comercios y empresas paraguayas, automatización con IA y operación en la nube. Atiende en remoto a todo Paraguay y Latinoamérica.
+
+- Sitio: https://mindtechpy.net
+- Dirección: Las Palmeras c/ Estudiantes Capiateños 627, Capiatá, Paraguay
+- Contacto: +595 981 586823 (WhatsApp) · andres.vera@mindtechpy.net
+
+## Servicios
+
+- [Software a medida](https://mindtechpy.net/#capacidades): sistemas web, móviles y de integración; de MVP a plataforma empresarial, con código fuente y documentación entregados.
+- [Web Express](https://mindtechpy.net/web-express): sitio corporativo llave en mano con dominio, hosting y correo, desde Gs 250.000 por mes + IVA.
+- Automatización e IA: procesos repetitivos convertidos en flujos trazables, con revisión humana.
+- Cloud y operación: despliegues, Kubernetes, observabilidad y mantenimiento de sistemas en producción.
+- Soporte y mantenimiento mensual de sistemas en producción.
+- [Staff augmentation](https://mindtechpy.net/staff-augmentation): desarrolladores que se integran al equipo del cliente.
+
+## Productos propios
+
+- [Gift Hub](https://mindtechpy.net/gifthub): pedidos, clientes y club de fidelización por WhatsApp Business para comercios; desde Gs 250.000 por mes + IVA.
+- Punto de Venta: ventas, caja, stock y clientes para comercios con una o varias sucursales; Gs 260.000 por mes + IVA.
+- [Accenova](https://accenova.mindtechpy.net): control de asistencia con geocerca, verificación facial y pre-liquidación con IPS.
+- Facturador electrónico (próximamente): facturación electrónica conectada a SIFEN de la DNIT.
+- [Redmine Estilo Jira](https://chromewebstore.google.com/detail/redmine-estilo-jira/lcnajdkndhjdmceegkmbiejfhndfliie): extensión gratuita de Chrome.
+
+## Clientes
+
+- [CCSPy](https://ccspy.com.py), Centro de Capacitación de Supervivencia Paraguay: sitio institucional con gestor de contenidos, app del alumno instalable con notificaciones y certificados verificables por QR.
+- [FoxBox](https://foxbox.com.py), courier internacional y casillero virtual: sitio corporativo con rutas, tarifas, calculadora y sucursales.
+- [Yvága Açai](https://yvaga-acai.com.py): sitio con menú, carrito y pedidos por WhatsApp.
+- [Obranova](https://obranova.com.py): cómputo métrico y presupuesto de obra para arquitectos.
+
+## Tecnologías
+
+Node.js, React, Angular, Flutter, Java / Spring Boot, Python, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS.

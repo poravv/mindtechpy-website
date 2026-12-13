@@ -76,6 +76,7 @@ test('should_publish_sitemap_and_robots_at_dist_root', () => {
   assert.match(sitemap, /https:\/\/mindtechpy\.net\/privacidad</);
   assert.match(sitemap, /https:\/\/mindtechpy\.net\/cookies</);
   assert.ok(fs.existsSync(path.join(__dirname, '../dist/robots.txt')), 'falta dist/robots.txt');
+  assert.ok(fs.existsSync(path.join(__dirname, '../dist/llms.txt')), 'falta dist/llms.txt');
 });
 
 test('should_build_gifthub_page_with_faq_schema_matching_visible_faq', () => {

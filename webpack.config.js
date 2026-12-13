@@ -56,6 +56,7 @@ module.exports = (env, argv) => {
           { from: 'public/ads.txt', to: '[name][ext]' },
           { from: 'public/favicon.ico', to: '[name][ext]' },
           { from: 'public/robots.txt', to: '[name][ext]' },
+          { from: 'public/llms.txt', to: '[name][ext]' },
           { from: 'public/sitemap.xml', to: '[name][ext]' }
         ],
       }),
